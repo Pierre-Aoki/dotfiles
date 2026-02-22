@@ -1,0 +1,11 @@
+# cache
+.cache/
+*.log
+
+# secrets
+.env
+*.key
+*.pem
+
+# system files
+.DS_Store
